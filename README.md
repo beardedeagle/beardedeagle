@@ -4,6 +4,10 @@
 
 Across Signal Operations in the U.S. Army, systems security and administration at IBM, and nearly 15 years at GoDaddy, I worked across signal operations, systems administration, networking, site reliability engineering, software development, and security engineering. The constant was designing and operating complex production-critical systems at scale, then building the tooling and guardrails that made them safer, more resilient, and easier to run.
 
+### Start Here
+
+[Portfolio](https://beardedeagle.github.io) · [Resume](https://beardedeagle.github.io/assets/Resume_Current.pdf) · [LinkedIn](https://www.linkedin.com/in/rlthompson1987/)
+
 The projects below reflect that mix: security that's structural, not bolted on, infrastructure that earns its uptime, and agentic systems that are governed instead of improvised.
 
 ---
@@ -44,8 +48,6 @@ Rust · Elixir · Erlang · Python · Go · TypeScript / JavaScript · C · C++ 
 
 🔬 **Nucleus** — TypeScript microkernel for agent systems. Sandboxed plugins, mediated host contexts, declarative security, and kernel-level observability. `TypeScript` `Bun` `TypeBox` `Zod` `OpenTelemetry`
 
-> Full project details, architecture write-ups, and design rationale at [beardedeagle.github.io](https://beardedeagle.github.io)
-
 ---
 
 ### Philosophy
@@ -56,4 +58,4 @@ Defensive by default. Secure by design. Right tool for the job. SOLID, DRY, KISS
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/rlthompson1987/) · [Portfolio](https://beardedeagle.github.io)
+[Portfolio](https://beardedeagle.github.io) · [Resume](https://beardedeagle.github.io/assets/Resume_Current.pdf) · [LinkedIn](https://www.linkedin.com/in/rlthompson1987/)
