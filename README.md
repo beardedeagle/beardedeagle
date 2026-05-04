@@ -26,6 +26,8 @@ Rust · Elixir · Erlang · Python · Go · TypeScript / JavaScript · C · C++ 
 
 **Public:**
 
+⛰️ **[Strata](https://github.com/beardedeagle/strata)** — Security-first language and Mantle runtime. Deterministic actors, explicit effects, capability-typed authority, and language-neutral `.mta` artifacts validated and supervised at execution. `Rust` `Language Design` `Runtime` `Actors` `Capabilities`
+
 🐒 **[MonkeyClaw](https://github.com/beardedeagle/MonkeyClaw)** — Secure-by-default BEAM-native AI workspace. LiveView dashboard, multi-backend chat, plug extensions, and BeamAgent-backed sessions. `Elixir` `Phoenix` `OTP` `LiveView` `SQLite3`
 
 ⚙️ **[BeamAgent](https://github.com/beardedeagle/beam-agent)** — BEAM-native SDKs for multi-backend agents. Unified sessions, routing, policy, memory, audit, and capability parity across runtimes. `Erlang/OTP` `Elixir`
