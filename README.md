@@ -14,7 +14,7 @@ The projects below reflect that mix: security that's structural, not bolted on, 
 
 ### Core Disciplines
 
-Systems Architecture · Software Engineering · Security Engineering · Distributed Systems · AI Agent Infrastructure · Platform Engineering · Site Reliability Engineering · Networking
+Systems Architecture · Software Engineering · Programming Language Design · Security Engineering · Distributed Systems · AI Agent Infrastructure · Platform Engineering · Site Reliability Engineering · Networking
 
 ### Languages / Ecosystem
 
@@ -26,7 +26,7 @@ Rust · Elixir · Erlang · Python · Go · TypeScript / JavaScript · C · C++ 
 
 **Public:**
 
-⛰️ **[Strata](https://github.com/beardedeagle/strata)** — Security-first language and Mantle runtime. Deterministic actors, explicit effects, capability-typed authority, and language-neutral `.mta` artifacts validated and supervised at execution. `Rust` `Language Design` `Runtime` `Actors` `Capabilities`
+🧱 **[Strata](https://github.com/beardedeagle/strata)** — Security-first language and Mantle runtime. Deterministic actors, explicit effects, capability-typed authority, and language-neutral `.mta` artifacts validated and supervised at execution. `Rust` `Language Design` `Runtime` `Actors` `Capabilities`
 
 🐒 **[MonkeyClaw](https://github.com/beardedeagle/MonkeyClaw)** — Secure-by-default BEAM-native AI workspace. LiveView dashboard, multi-backend chat, plug extensions, and BeamAgent-backed sessions. `Elixir` `Phoenix` `OTP` `LiveView` `SQLite3`
 
